@@ -3,7 +3,7 @@ Dalcoms 에서 구글 플레이스토어에 출시하는 안드로이드 애플�
 
 1. 애플리케이션 제목 : 복불복 이빨뽑기
 2. 애플리케이션 內 권한요청 항목 및 처리 내용
-2-1.  권한요청 항목
+   2-1.  권한요청 항목
   * uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"
   * uses-permission android:name="android.permission.INTERNET"
 3. 처리내용
@@ -20,7 +20,7 @@ Dalcoms' privacy practices for Android applications on the Google Play Store com
 
 1. Appplication : Teeth Roulette
 2. Use permission in this application
-2-1. Permission
+   2-1. Permission
   * uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"
   * uses-permission android:name="android.permission.INTERNET"
 3. Purpose
